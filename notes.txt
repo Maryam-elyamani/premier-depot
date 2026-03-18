@@ -1,6 +1,4 @@
 Ceci est un fichier de test.
-<<<<<<< HEAD
 Modification depuis la branche feature1
-=======
 Modification depuis la branche feature2
->>>>>>> feature2
+
